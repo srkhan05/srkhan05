@@ -5,9 +5,7 @@
 ## About Me
 
 I am an Information Technology student with a strong interest in Cybersecurity, Network Security, and Offensive Security.
-
 My primary goal is to develop practical skills in Red Team operations and Penetration Testing while building a strong foundation in networking, system security, and web application security.
-
 I enjoy exploring security concepts, working on hands-on labs, solving practical challenges, and developing cybersecurity projects.
 
 Currently, I am focused on:
